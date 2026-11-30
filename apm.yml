@@ -1,0 +1,6 @@
+{
+  "name": "confluence",
+  "version": "1.0.0",
+  "description": "Confluence Cloud operations for KIAO agents",
+  "targets": ["codex", "claude"]
+}
